@@ -4,7 +4,7 @@
 
 This app is a godot project made with the help of claude code (plugin part because i don't know kotlin yet) and chatGPT (button and button pushed sprite).
 The app in itself just display a button with the USSR hammer and sickle and plays the USSR anthem when pushed.
-When launched, a media notification pops up in the notifications pannel and, when pushed, plays the USSR anthem.
+When launched, a media notification pops up in the notifications pannel and, when pushed, plays the USSR anthem, even on lock screen.
 
 ## Repository
 
